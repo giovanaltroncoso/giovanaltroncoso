@@ -1,22 +1,34 @@
-<div align="center">
-  <img height="200" src="https://i.pinimg.com/1200x/a7/e0/12/a7e012ddac3800ef9bcd347b2f54e693.jpg"  />
-</div>
+# Giovana L Troncoso
 
+**Estudante de Análise e Desenvolvimento de Sistemas** em Fortaleza/CE  
+Aprendendo fundamentos sólidos de engenharia de software e aprimorando lógica de programação.
 
-# [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=87CEFA&size=28&center=true&vCenter=true&width=1000&lines=Olá,+me+chamo+Giovana+Troncoso+;+Tenho+27+anos+de+idade+;+Atualmente+estou+morando+em+Fortaleza/CE+-+Brasil;Estou+em+transição+de+carreira+para+a+área+de+tecnologia;Seja+muito+bem-vindo(a)!+:%29)](https://git.io/typing-svg)
+[LinkedIn](https://www.linkedin.com/in/giovanatroncoso) · [Beecrowd](https://judge.beecrowd.com/pt/profile/1237922)
 
+---
 
-<h4 align="left">Competências:</h4>
+## Sobre mim
 
-###
+* Estudante de Análise e Desenvolvimento de Sistemas (ADS).
+* Focada em **Programação Orientada a Objetos (Java)**, **estruturas de dados** e **desenvolvimento back-end**.
+* Cursando preparatório de **Cibersegurança**
 
-<div align="left">
+---
+
+## Tecnologias e Ferramentas
+
+<div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
 </div>
 
+---
 
+## O que estou construindo
+
+* Resolvendo desafios de lógica e algoritmos regularmente no **Beecrowd**.
+* Desenvolvendo projetos acadêmicos e pessoais em **Java** com foco em estruturas de dados avançadas e manipulação de arquivos.
 
 
 
