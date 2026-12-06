@@ -11,7 +11,7 @@ Aprendendo os fundamentos de engenharia de software e me desenvolvendo como prof
 
 Tenho interesse em todas as etapas do desenvolvimento de software, da análise e do levantamento de requisitos à implementação, com atenção especial à documentação e à prototipação.
 
-Além do desenvolvimento, também me interesso por segurança da informação. Participei por seis meses do projeto **Mulher Digital**, uma formação preparatória para a certificação [**Cisco Certified Support Technician (CCST)**](https://www.credly.com/badges/732ac70c-e381-47bf-9225-cbec75ce6051/linked_in_profile), na qual fui aprovada.
+Além do desenvolvimento, também me interesso por cibersegurança. Participei por seis meses do projeto **Mulher Digital**, uma formação preparatória para a certificação [**Cisco Certified Support Technician (CCST)**](https://www.credly.com/badges/732ac70c-e381-47bf-9225-cbec75ce6051/linked_in_profile), na qual fui aprovada.
 
 ---
 
