@@ -1,7 +1,7 @@
 # Giovana Lima Troncoso
 
 **Estudante de Análise e Desenvolvimento de Sistemas** em Fortaleza/CE  
-Aprendendo os fundamentos de engenharia de software e me desenvolvendo como profissional Full Stack. Paralelamente, estudo e aprimoro minhas habilidades em cibersegurança..
+Aprendendo os fundamentos de engenharia de software e me desenvolvendo como profissional Full Stack. Paralelamente, estudo e aprimoro minhas habilidades em cibersegurança.
 
 [LinkedIn](https://www.linkedin.com/in/giovanatroncoso/) · [Beecrowd](https://judge.beecrowd.com/pt/profile/1237922)
 
